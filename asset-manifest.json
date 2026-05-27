@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Movieapp/static/css/main.32e61399.css",
+    "main.js": "/Movieapp/static/js/main.93d97a1a.js",
+    "static/js/453.41a6f6bd.chunk.js": "/Movieapp/static/js/453.41a6f6bd.chunk.js",
+    "index.html": "/Movieapp/index.html",
+    "main.32e61399.css.map": "/Movieapp/static/css/main.32e61399.css.map",
+    "main.93d97a1a.js.map": "/Movieapp/static/js/main.93d97a1a.js.map",
+    "453.41a6f6bd.chunk.js.map": "/Movieapp/static/js/453.41a6f6bd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.32e61399.css",
+    "static/js/main.93d97a1a.js"
+  ]
+}
